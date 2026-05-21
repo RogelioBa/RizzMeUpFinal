@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.mycompany</groupId>
+    <artifactId>RizzMeUp</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>RizzMeUp</name>
+    <modules>
+        <module>DTO</module>
+        <module>negocios_preferencias</module>
+        <module>negocios_explorarPerfiles</module>
+        <module>negocios_gestionPerfil</module>
+        <module>negocios_parejaIdeal</module>
+        <module>negocios_dar_like_generar_match</module>
+        <module>infraestructura</module>
+        <module>persistencia</module>
+        <module>RizzMeUp-master</module>
+    </modules>
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>RizzMeUp_Rogelio</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.release>17</maven.compiler.release>
+    </properties>
+</project>

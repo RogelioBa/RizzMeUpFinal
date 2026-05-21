@@ -1,0 +1,33 @@
+# Maven build output
+target/
+*.class
+
+# NetBeans files
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+nb-configuration.xml
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled JARs (keep project JARs if needed, ignore temp ones)
+*.jar
+
+# Log files
+*.log
+
+# Large UML backup files
+*_backup.mdj
